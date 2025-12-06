@@ -1,3 +1,16 @@
+@media (min-width: 992px) {
+  .navbar .dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0; 
+  }
+  .navbar .dropdown:hover .dropdown-toggle::after {
+    border-top: .3em solid transparent;
+  }
+}
+
+html{
+    scroll-padding-top: 100px;
+}
 .top-header{
     background: #023b6d;
 }
@@ -9,6 +22,7 @@ ul{
  a{
     text-decoration: none;
 } 
+
 .main-header{
     background: #37517e;
     padding: 20px 0;
@@ -21,13 +35,13 @@ ul{
 .nav-bar li a{
  padding: 17px 15px;
 }
-.nav-bar .nav-item a.active-bar{
+.navbar-nav .nav-item .nav-link.active-bar{
     color: #47b2e4;
 }
-.nav-bar .nav-item:hover .nav-link{
-    color: #47b2e4;
+.navbar-nav .nav-item .nav-link:hover{
+    color: #47b2e4 !important;
 }
-.nav-bar .nav-item .nav-link{
+.navbar-nav .nav-item .nav-link{
     color: #fff;
     font-size: 15px;
     font-family: "Poppins",  sans-serif;
@@ -45,6 +59,16 @@ ul{
     font-size: 17px;
     margin: 0 0 0 30px;
     border: none;
+}
+.navbar .dropdown-menu {
+    min-width: 150px;      
+    width: auto;           
+    padding: 8px 0;
+    border-radius: 6px;    
+    position: absolute;
+}
+.navbar .dropdown-menu .dropdown-item {
+    padding: 6px 15px;
 }
 .hero-text h1{
     font-size: 45px;
